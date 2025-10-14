@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>كيفية إنشاء موقع احترافي</title>
+  <!-- ربط ملف CSS خارجي لتنسيق الموقع -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- رأس الموقع: يحتوي على شعار وقائمة تنقل -->
+  <header>
+    <h1 class="site-logo">دليلك لإنشاء موقع احترافي</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#about">عن الموقع</a></li>
+        <li><a href="#services">الخدمات</a></li>
+        <li><a href="#contact">اتصل بنا</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" onsubmit="searchPage(event)">
+      <input type="text" id="searchInput" placeholder="ابحث في الصفحة...">
+      <button type="submit">بحث</button>
+    </form>
+    <a href="page2.html" class="login-btn">تسجيل الدخول</a>
+  </header>
+
+  <!-- محتوى الموقع الرئيسي -->
+  <main>
+    <section id="home">
+      <h2>الخطوة 1: تخطيط الموقع</h2>
+      <p>حدد هدف الموقع، الفئة المستهدفة، والأقسام الرئيسية.</p>
+    </section>
+    <section id="about">
+      <h2>الخطوة 2: تصميم واجهة المستخدم</h2>
+      <p>استخدم ألوان متناسقة وخطوط واضحة، واهتم بتجربة المستخدم.</p>
+    </section>
+    <section id="services">
+      <h2>الخطوة 3: كتابة الكود</h2>
+      <p>استخدم HTML لبناء الهيكل، CSS للتنسيق، وJavaScript لإضافة التفاعلية.</p>
+    </section>
+    <section id="contact">
+      <h2>الخطوة 4: اختبار الموقع</h2>
+      <p>اختبر الموقع على أجهزة مختلفة وتأكد من سرعة التحميل وسهولة الاستخدام.</p>
+    </section>
+  </main>
+
+  <!-- تذييل الموقع -->
+  <footer>
+    <p>© 2025 جميع الحقوق محفوظة. صمم بواسطة أحمد.</p>
+  </footer>
+  <script>
+    function searchPage(event) {
+      event.preventDefault();
+      var term = document.getElementById('searchInput').value.trim();
+      if (term) {
+        window.find(term);
+      }
+    }
+  </script>
+  <script src="main.js"></script>
+</body>
+</html>
